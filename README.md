@@ -1038,6 +1038,13 @@ ollama run deepseek-r1:8b
 - **Features**: Load balancing, caching, rate limiting, cost tracking
 - **Enterprise**: Production-grade reliability features
 
+**[ai-panel](https://github.com/ai-dashboad/ai-panel)** ⭐⭐⭐ 💰
+
+- **What it does**: MIT-licensed, self-hosted AI API gateway written in Go (Kratos) with a React console
+- **Best for**: Self-hosting an AI API gateway or token relay in front of multiple upstream providers
+- **Features**: OpenAI- and Anthropic-compatible endpoints, cross-protocol conversion, upstream key-pool failover, RPM/TPM rate limits, prepaid usage billing
+- **Pricing**: Free and open source (MIT)
+
 **[HeliconeAI](https://github.com/Helicone/helicone)** ⭐⭐⭐ 💰
 
 - **What it does**: Open source observability platform for generative AI
