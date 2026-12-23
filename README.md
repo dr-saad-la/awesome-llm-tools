@@ -1053,6 +1053,14 @@ ollama run deepseek-r1:8b
 - **Focus**: Enterprise and research use cases
 
 ---
+**[MartLLM](https://martllm.com/)** ⭐⭐⭐ 💵
+
+- **What it does**: Single key over 395 image, 614 video, 79 music and 65 audio models, with a cost quote before each call
+- **Best for**: Product shots and short ad clips from a photo or prompt, and any agent that needs media without per-model wiring
+- **Features**: OpenAI-compatible base URL, hosted MCP server plus keyless `/mcp/public` endpoint, quoted cost per call, MIT plugin and CLI for Claude Code
+- **Focus**: Commerce media. No free tier, so the quote is the budget control
+
+---
 
 ## 🔬 Research & Evaluation Tools
 
