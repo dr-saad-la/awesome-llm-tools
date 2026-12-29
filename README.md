@@ -1468,6 +1468,13 @@ ollama run deepseek-r1:8b
 - **Unique**: Minimal setup — drop-in wrapper around the OpenAI client;
   good for teams starting with observability
 
+**[NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi)** ⭐⭐ 🔄
+
+- **What it does**: Compare n8n mission manifests and inspect aligned model observations with a local fixture.
+- **Best for**: n8n integrators comparing measured workflow steps across repeated runs.
+- **Pricing**: MIT-licensed connector with a local example. Hosted measurement requires an account.
+
+
 ---
 
 ## ✍ Prompt Engineering
