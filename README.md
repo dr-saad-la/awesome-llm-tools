@@ -218,6 +218,13 @@ platforms - everything you need to build with LLMs.
 
 ---
 
+**[Seb AI](https://sebaioffical.lovable.app)** ⭐⭐⭐ 🔄
+
+- **Models**: S1 Mini, S1, S1 Pro, S2, Coder, S3 (free); S4, S4.1 (premium)
+- **Best for**: Free AI chat with no sign-up needed, plus API access and Seb AI Studio
+- **Pricing**: Free models; premium S4/S4.1
+- **Unique**: Trained by Seb AI Inc, with Seb AI Studio at /webstudio
+
 ## 🔓 Open Source Models
 
 ### Meta Llama
